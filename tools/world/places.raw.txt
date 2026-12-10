@@ -732,7 +732,7 @@ Dun Fort|castle|ll:36.553,-5.752|-
 Hollard castle|ruin|ll:36.660,-5.640|-
 Gods Eye town|town|ll:37.490,-9.950|-
 Village near Harrenhal|village|ll:38.460,-9.100|-
-Burned village on the Red Fork|ruin|ll:40.762,-12.695|-
+Burned village on the Red Fork|ruin|ll:40.806,-12.444|-
 Iron Holt|castle|ll:41.950,-20.620|-
 Standfast|castle|ll:32.460,-17.280|-
 Barrow Hall|castle|ll:50.715,-17.300|-

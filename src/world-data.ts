@@ -714,7 +714,7 @@ export const PLACES: [string, string, number, number][] = [["The Lands of Always
   ["Hollard castle","ruin",36.66,-5.64],
   ["Gods Eye town","town",37.49,-9.95],
   ["Village near Harrenhal","village",38.46,-9.1],
-  ["Burned village on the Red Fork","ruin",40.76,-12.7],
+  ["Burned village on the Red Fork","ruin",40.81,-12.44],
   ["Iron Holt","castle",41.95,-20.62],
   ["Standfast","castle",32.46,-17.28],
   ["Barrow Hall","castle",50.72,-17.3],
