@@ -536,7 +536,7 @@ export const PLACES: [string, string, number, number][] = [["The Lands of Always
   ["Wendish Town","village",41.82,-13.21],
   ["Mudgrave","town",40.94,-13.11],
   ["Pennytree","village",40.76,-13.48],
-  ["Inn of the Kneeling Man","inn",40.71,-12.54],
+  ["Inn of the Kneeling Man","inn",40.81,-12.55],
   ["Sallydance","village",40.59,-11.57],
   ["Nutten","town",40.65,-10.23],
   ["Riverbend","village",40.4,-10.78],
