@@ -551,7 +551,7 @@ Ramsford|village|-|@1615,3982
 Wendish Town|village|-|@1572,4025
 Mudgrave|town|-|@1575,4102
 Pennytree|village|-|@1548,4118
-Inn of the Kneeling Man|inn|-|@1615,4122
+Inn of the Kneeling Man|inn|ll:40.81,-12.554|-
 Sallydance|village|-|@1684,4133
 Nutten|town|-|@1780,4128
 Riverbend|village|-|@1740,4150
@@ -732,7 +732,7 @@ Dun Fort|castle|ll:36.553,-5.752|-
 Hollard castle|ruin|ll:36.660,-5.640|-
 Gods Eye town|town|ll:37.490,-9.950|-
 Village near Harrenhal|village|ll:38.460,-9.100|-
-Burned village on the Red Fork|ruin|ll:40.762,-12.695|-
+Burned village on the Red Fork|ruin|ll:40.806,-12.444|-
 Iron Holt|castle|ll:41.950,-20.620|-
 Standfast|castle|ll:32.460,-17.280|-
 Barrow Hall|castle|ll:50.715,-17.300|-
